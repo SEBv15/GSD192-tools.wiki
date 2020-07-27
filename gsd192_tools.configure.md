@@ -1,4 +1,4 @@
-### `gsd192_tools.calibration`
+### `gsd192_tools.configure`
 
 Function that allows basic configuration of detector like threshold, gain, and shaping time.
 
