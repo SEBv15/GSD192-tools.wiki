@@ -9,5 +9,5 @@ GSD192-tools contains a variety of primarily python scripts that concern the Ger
 
 - [`gsd192_tools.bluesky.GSD192`](gsd192_tools.bluesky.GSD192) - A bluesky compatible interface for taking data with the detector
 - `gsd192_tools.calibration` - A variety of functions and classes used to calibrate data based on known energy peaks
-- `gsd192_tools.configure` - Function to configure threshold, gain, and shaping time of detector
+- [`gsd192_tools.configure`](gsd192_tools.configure) - Function to configure threshold, gain, and shaping time of detector
 - `gsd192_tools.zclient` - Class to interact with the detector over ZeroMQ
