@@ -1,6 +1,6 @@
 ### `gsd192_tools.configure`
 
-Function that allows basic configuration of detector like threshold, gain, and shaping time.
+Function that allows basic configuration of detector like threshold, gain, and shaping time over ZeroMQ.
 
 ```python
 from gsd192_tools import configure
