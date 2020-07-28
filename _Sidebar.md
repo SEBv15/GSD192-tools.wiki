@@ -3,6 +3,7 @@
 **Commands**
 * gsd192-monitor
 * gsd192-configure
+* gsd192-time-mca
 
 **Python**
 * Bluesky
