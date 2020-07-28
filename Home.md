@@ -4,6 +4,7 @@ GSD192-tools contains a variety of primarily python scripts that concern the Ger
 
 - `gsd192-monitor` - Opens a matplotlib graph that display the data being collected live
 - `gsd192-configure` - Configure threshold, gain, and shaping time of detector
+- `gsd192-time-mca` - Take data for a specified amount of seconds and save directly to an `.mca` file
 
 ## Python library
 
@@ -11,3 +12,4 @@ GSD192-tools contains a variety of primarily python scripts that concern the Ger
 - [`gsd192_tools.calibration`](gsd192_tools.calibration) - A variety of functions and classes used to calibrate data based on known energy peaks
 - [`gsd192_tools.configure`](gsd192_tools.configure) - Function to configure threshold, gain, and shaping time of detector
 - `gsd192_tools.zclient` - Class to interact with the detector over ZeroMQ
+- `gsd192_tools.zclient_time_mca` - Code for the gsd192-time-mca command
