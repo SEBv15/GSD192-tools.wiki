@@ -1,6 +1,6 @@
 GSD192-tools contains a variety of primarily python scripts that concern the Germanium Strip detector
 
-## Shell commands
+## Console commands
 
 - `gsd192-monitor` - Opens a matplotlib graph that display the data being collected live
 - `gsd192-configure` - Configure threshold, gain, and shaping time of detector
