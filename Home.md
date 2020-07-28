@@ -4,7 +4,7 @@ GSD192-tools contains a variety of primarily python scripts that concern the Ger
 
 - `gsd192-monitor` - Opens a matplotlib graph that display the data being collected live
 - `gsd192-configure` - Configure threshold, gain, and shaping time of detector
-- `gsd192-time-mca` - Take data for a specified amount of seconds and save directly to a `.mca` file
+- [`gsd192-time-mca`](gsd192-time-mca) - Take data for a specified amount of seconds and save directly to a `.mca` file
 
 ## Python library
 
