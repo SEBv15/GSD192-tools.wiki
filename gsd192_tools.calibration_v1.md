@@ -1,4 +1,4 @@
-### `gsd192_tools.calibration`
+### `gsd192_tools.calibration_v1`
 
 This is a very bare library that contains a `Pixel` class which can be used to calibrate strips based on known peak energies. Since there is a considerable amount of code needed to get it working, it is a good idea to look at the [calibration example notebook](https://github.com/SEBv15/GSD192-tools/blob/master/example_notebooks/Calibration.ipynb) in `example_notebooks`.
 
